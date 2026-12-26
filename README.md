@@ -6,6 +6,7 @@ Ho Chi Minh City, Vietnam · 3+ Years Production Experience · Mobile 2D/3D Game
 [![Email](https://img.shields.io/badge/Email-hoangndgcs18383%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hoangndgcs18383@gmail.com)
 [![itch.io](https://img.shields.io/badge/Play_Demos-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://hoang2607.itch.io)
 [![GitHub](https://img.shields.io/badge/GitHub-hoangndgcs18383-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hoangndgcs18383)
+[![Resume PDF](https://img.shields.io/badge/Resume-Download_PDF-1D4ED8?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://github.com/hoangndgcs18383/hoangndgcs18383/blob/main/NguyenDucHoang_UnityDeveloper_CV.pdf)
 
 ---
 
