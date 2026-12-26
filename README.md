@@ -1,7 +1,7 @@
 # Nguyen Duc Hoang
 
-**Unity Developer | Gameplay & Systems Programmer**  
-Ho Chi Minh City, Vietnam · 3.5+ Years Production Experience · Mobile 2D/3D Games (iOS & Android)
+**Unity Developer | Gameplay, Systems & Full-Stack Game Programmer**  
+Ho Chi Minh City, Vietnam · 3.5+ Years Production Experience · Unity 6 / C# / URP / Mobile & WebGL
 
 [![Email](https://img.shields.io/badge/Email-hoangndgcs18383%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:hoangndgcs18383@gmail.com)
 [![itch.io](https://img.shields.io/badge/Play_Demos-itch.io-FA5C5C?style=flat-square&logo=itch.io&logoColor=white)](https://hoang2607.itch.io)
@@ -10,7 +10,7 @@ Ho Chi Minh City, Vietnam · 3.5+ Years Production Experience · Mobile 2D/3D Ga
 
 ---
 
-Unity & C# Developer with **3.5+ years of production experience** shipping commercial 2D/3D mobile games across **Hyper-Casual, Puzzle, Casual Survival, Slots, Turn-Based, and Online 3D / MMORPG**. Experienced in modular gameplay systems, physics & combat mechanics, AI state machines, object pooling, Unity Addressables, client-side profiling/optimization, RESTful APIs/WebSockets, custom SDK wrappers, and end-to-end iOS/Android deployment.
+Unity & C# Developer with **3.5+ years of professional experience** shipping commercial 2D/3D mobile, WebGL, and PC games across **Hyper-Casual, Puzzle, Racing, Casual Survival, Slots, Turn-Based, and Online 3D / MMORPG**. Strong focus on **Unity 6 (URP) architecture**, modular gameplay systems, physics & AI mechanics, memory/rendering optimization, automated EditMode/PlayMode testing, custom **Cloudflare Workers + D1** game backends, real-time WebSocket interactive apps, and end-to-end iOS/Android deployment.
 
 ---
 
@@ -29,7 +29,7 @@ Unity & C# Developer with **3.5+ years of production experience** shipping comme
 - Developed and maintained core gameplay systems and reusable gameplay components across shipped iOS/Android titles (`Swingo!`, `Zoo Clash.IO`, `Goods Store: Sort Master`, `Block Jam: Bunny Dash`, `Collect Pills`, `Jackpot Riches`).
 - Built a unified **custom SDK integration wrapper** covering Firebase Analytics, AdMob, IronSource, IAP, and third-party monetization/tracking SDKs for iOS and Android.
 - Optimized mobile performance through **object pooling**, **Unity Addressables**, and client-side memory management.
-- Led **iOS build & release pipelines** (native plugins, Xcode signing, TestFlight, App Store) and collaborated with Game Designers and QA to ship soft-launch builds.
+- Led **iOS build & release pipelines** (native plugins, Xcode signing, TestFlight, App Store) and collaborated with Game Designers and QA to deliver soft-launch builds.
 
 ### SoFun — Unity Developer
 **04/2024 – 09/2024** · *Online 2D Turn-Based Games*
@@ -47,74 +47,93 @@ Unity & C# Developer with **3.5+ years of production experience** shipping comme
 
 ---
 
-## Featured Commercial & Shipped Games
+## Live & Shipped Games (Google Play · App Store · WebGL)
 
-### 1. Swingo! — Physics-Based Grappling Game
+### 1. Neon Shift – Lane & Color — Multi-Platform Puzzle Racer (Unity 6)
+**Indie Release (`v3.2.0`)** · `2026` · [Google Play](https://play.google.com/store/apps/details?id=games.hz.neonshiftpuzzlleracer) · [Play Live WebGL](https://nspr-api-prod.shelvoria-leaderboard.workers.dev/)
+
+<!-- ![Neon Shift Gameplay](./assets/neon-shift.gif) -->
+
+- Built and shipped a **100-level Story Race + Arcade + Daily Challenge** puzzle racer across **Android (AAB), WebGL, and Windows x64** in Unity 6 URP (`485+` C# scripts).
+- Engineered a custom **Cloudflare Workers + D1** backend with Firebase RS256 JWKS auth, 4 leaderboard periods, versioned Cloud Save (`409` conflict merge), rate limiting, and chunked-gzip WebGL asset streaming.
+- Applied `androidUseSwappy` frame pacing, `LineRenderer`/`CommandBuffer` reuse, and verified `45/45` pure-C# `ApiCore` unit tests alongside Windows smoke benchmarks (`58.6 FPS`, `p95 16.68 ms`).
+- **Tech:** `Unity 6` `URP` `C#` `Addressables` `Cinemachine` `UniTask` `Cloudflare Workers` `D1` `Firebase` `AdMob`
+
+### 2. Shelvoria: Triple Goods Sort — 3D/2D Sorting Puzzle (Unity 6)
+**Indie Release (`v2.6.0`)** · `2026` · [Google Play](https://play.google.com/store/apps/details?id=com.hzeff.shelvoria) · [Android APK Releases](https://github.com/hoangndgcs18383/shelvoria-releases)
+
+<!-- ![Shelvoria Gameplay](./assets/shelvoria.gif) -->
+
+- Shipped a live triple-goods sorting puzzle with meta progression (*Kitty Town*, *Kitty Friends*, *Kitty Adventure*) in Unity 6 URP (`520+` C# scripts) with automated Android AAB/Fastlane and WebGL pipelines.
+- Built a custom **Cloudflare Workers + D1** online service powering Global/Weekly/Daily Leaderboards, Firebase Auth + Google Sign-In, versioned Cloud Save (`409` conflict resolution), Friends system, and IP/UID rate limiting.
+- Cut album-page memory allocations from **184 KB down to ~1.5 KB** and maintained **262/262 passing Unity EditMode tests**.
+- **Tech:** `Unity 6` `URP` `C#` `Addressables` `UniTask` `Cloudflare Workers` `D1` `Firebase Auth/Remote Config` `AdMob` `IAP`
+
+### 3. Swingo! — Physics-Based Grappling Game
 **PlayAds (Team of 3)** · `04/2025 – 11/2025` · [App Store](https://apps.apple.com/us/app/swingo/id6752890137) · [Sensor Tower](https://app.sensortower.com/overview/game.swg.swingo?country=US)
 
 <!-- ![Swingo Gameplay](./assets/swingo-gameplay.gif) -->
 
-- Engineered a `Rigidbody2D` grappling and swinging system with custom rope constraints, velocity control, gravity/drag tuning, and high-speed collision handling for smooth 2D mobile feel.
+- Engineered a `Rigidbody2D` grappling and swinging system with custom rope constraints, velocity control, gravity/drag tuning, and high-speed collision handling for responsive 2D mobile feel.
 - **Tech:** `Unity` `C#` `Rigidbody2D` `2D Physics`
 
-### 2. Zoo Clash.IO — Casual Survival Arena
-**PlayAds (Team of 3)** · `03/2025 – 11/2025` · [App Store](https://apps.apple.com/vn/app/zoo-clash/id6749734079?l=vi) · [Google Play](https://play.google.com/store/apps/details?id=game.zcl.zoo.clash) · [Play on itch.io](https://hoang2607.itch.io/zooclashio)
+### 4. Zoo Clash.IO / Animal Gothic Realm — Casual Survival Arena
+**PlayAds → Indie Unity 6 Evolution** · `03/2025 – 2026` · [App Store](https://apps.apple.com/vn/app/zoo-clash/id6749734079?l=vi) · [Google Play](https://play.google.com/store/apps/details?id=game.zcl.zoo.clash) · [Play on itch.io](https://hoang2607.itch.io/zooclashio)
 
 <!-- ![Zoo Clash Gameplay](./assets/zoo-clash-gameplay.gif) -->
 
-- Built the arena survival loop with food collection, tier-based evolution, player growth, live leaderboard updates, and tuned multi-entity bot AI target selection.
-- **Tech:** `Unity` `C#` `AI Behavior` `Addressables` `Unity Cloud` `Firebase` `AdMob`
+- Built the arena survival loop with tier-based evolution, food collection, live leaderboard updates, and tuned multi-entity bot AI target selection.
+- Evolved the codebase into **Animal Gothic Realm** (Unity 6 URP + `ZeffStudioFrameWork`, `404+` C# scripts) adding Castle Survival, Toy Combat/Wardrobe systems, and Toy Plastic UI (`v0.0.2` Android AAB).
+- **Tech:** `Unity 6` `C#` `ZeffStudioFrameWork` `AI Behavior` `Addressables` `UniTask` `Firebase` `AdMob`
 
-### 3. Goods Store: Sort Master — Triple-Shelf Match-3 Puzzle
-**PlayAds (Team of 3)** · `05/2025 – 11/2025` · [Play on itch.io](https://hoang2607.itch.io/goods-store-sort-master)
+### 5. Goods Store: Sort Master & Block Jam: Bunny Dash / Mochi Hop
+**PlayAds → Indie Unity 6 Evolution** · `05/2025 – 2026` · [Sort Master (itch.io)](https://hoang2607.itch.io/goods-store-sort-master) · [Bunny Dash (itch.io)](https://hoang2607.itch.io/block-jam-bunny-dash)
 
-<!-- ![Goods Store Gameplay](./assets/goods-store-gameplay.gif) -->
+- **Goods Store: Sort Master:** Architected slot-based triple-shelf matching, combo chains, dynamic slot-shifting, and Addressables memory optimization.
+- **Block Jam: Bunny Dash / Mochi Hop (`v1.0.0` AAB):** Built grid-based block sliding, responsive touch input, timed challenges, locks/keys/boosters, and Unity 6 `BlockJam.*` ScriptableObject level architecture (`572+` C# scripts).
 
-- Architected a slot-based triple-shelf item matching board supporting dynamic slot-shifting, combo chains, score feedback, and automated valid-board rearrangement.
-- Integrated `Addressables` and optimized asset/memory footprint for mobile devices.
-- **Tech:** `Unity` `C#` `Board Architecture` `Addressables` `Firebase` `AdMob`
-
-### 4. Block Jam: Bunny Dash — Grid-Based Block-Sliding Puzzle
-**PlayAds (Team of 3)** · `05/2025 – 11/2025` · [Play on itch.io](https://hoang2607.itch.io/block-jam-bunny-dash)
-
-<!-- ![Block Jam Gameplay](./assets/block-jam-gameplay.gif) -->
-
-- Built grid-based block sliding, responsive mobile touch controls, and timed level challenges.
-- Implemented special blocks, locks, keys, and booster interactions with `Addressables`, `Firebase`, and `AdMob`.
-- **Tech:** `Unity` `C#` `Grid Mechanics` `Addressables` `Firebase` `AdMob`
-
-### Other Shipped & Commercial Titles
+### Other Commercial Titles
 
 | Game | Period | Highlights |
 |---|---|---|
 | **Collect Pills** *(Arcade)* | `04/2025 – 11/2025` | Color-matching gameplay loop, combo scoring, mobile runtime stability & performance optimization |
-| **Jackpot Riches – Casino Slots** | `10/2024 – 03/2025` | `WebSocket` event handling for real-time slot gameplay synchronization, asset loading & runtime resource optimization |
+| **Jackpot Riches – Casino Slots** | `10/2024 – 03/2025` | `WebSocket` event handling for synchronized slot gameplay, asset loading & runtime resource optimization |
 | **Freaky Ball** *(Hyper-Casual)* | `12/2023 – 03/2024` | Core hyper-casual gameplay loop, monetization flows, `Firebase` & `AdMob` integration |
-| **Mimiland** *(3D MMORPG — Topebox)* | `08/2022 – 03/2024` | Social interaction features, avatar customization, in-game Chat, dynamic Story system & large-scale 3D optimization |
+| **Mimiland** *(3D MMORPG — Topebox)* | `08/2022 – 03/2024` | Social interactions, avatar customization, in-game Chat, dynamic Story system & large-scale 3D optimization |
 
 ---
 
-## Independent Unity Prototypes (2026)
+## Flagship Indie Unity 6 & Interactive Live Projects (2026)
 
-| Prototype | Date | Key Systems & Mechanics Implemented |
+| Project | Stack & Scale | Engineering Highlights |
 |---|---|---|
-| **Smash Arena** | `09/2026` | Physics-driven movement, collision & bounce mechanics, slow-motion, health/shield systems, wave spawning, pooled VFX |
-| **Gravity Slash** | `09/2026` | Gravity-driven movement with adjustable acceleration/drag, orbital motion, high-speed slash attacks, gravity zones, pickups |
-| **Aegis Storm** | `09/2026` | Multi-shield loadout system, bash-based projectile parries, enemy archetypes, wave stat scaling, pooled combat effects |
-| **Spectrum Slayer** | `08/2026` | Red/blue polarity combat states, color-reactive hazards & zones, bombs, black-hole forces, pooled world chunks |
-| **Drift Slash: Neon Takedown** | `08/2026` | Mobile drift driving controls, acceleration & nitro boost, enemy pursuit/collision combat, survival scoring, tutorial flow |
-| **Spirit Jack** | `08/2026` | Twin-stick shooter prototype with time-freeze mechanics, physics-based combat, and responsive mobile controls |
+| **Outbreak: Zone 13** *(3D Zombie Survival)* | `Unity 6.3 LTS` `URP 3D` `NavMesh` `Input System` (`777` C# scripts) | Mobile-first 3D zombie survival featuring NavMesh zombie/auto-play AI, modular ScriptableObject Combat/Inventory/Building/World systems, **122 EditMode + 100 PlayMode test scripts**, and 195 Editor tools |
+| **Chibi Cozy Farm** *(3D Farming Sim)* | `Unity 6.3 LTS` `URP 3D` `Addressables` `Node.js` (WebGL · Windows · Android) | 64-plot 3D cozy farming sim with bulk planting, animals, crafting, Save v4, custom `Chibi Farm/Flower` shader; profiled at **107 batches / 22 SetPass calls**, **343/343 Unity EditMode** + **228/228 Server tests** passing |
+| **WarLive** *(3D TikTok LIVE Battle)* | `Three.js 0.170` `Node.js` `WebSocket` (Live-Deployed) | Real-time interactive 3D faction war driven by TikTok LIVE comments/likes/gifts: 70×172m 3-lane battlefield, 7 unit archetypes (incl. flying dragons), 6-mode cinematic AI camera, adaptive FPS quality scaling (`<40 FPS`), crash-resilient state snapshots, Web Admin & automated analytics reports |
+| **OrderNhacLive** *(Live Stream Suite)* | `Node.js` `WebSocket` `CoreWebView2` (Live-Deployed Desktop App) | Single-process multi-window `CoreWebView2` desktop app for TikTok LIVE streamers: priority YouTube music queue, 3D mascot overlay, 8-theme Subathon timer, 6-theme Top-Likes leaderboard, VIP entrance movies, and AI TTS comment reader with Windows SpeechSynthesis failover |
 
 ---
 
-## Open-Source Unity Packages & Indie Releases
+## Open-Source Unity UPM Packages
 
 | Repository | Description | Key Highlights |
 |---|---|---|
-| **[ZeffStudioFrameWork](https://github.com/hoangndgcs18383/ZeffStudioFrameWork)** | Modular UPM Unity Framework (`v0.7.0`, Unity 2022.3) | Explicit-ownership Addressables, Pooling, Encrypted Multi-slot Save, Async StateMachine, Layered UI, RedDot Tree, Localization, Procedural Tweening, UI Toolkit Editor tools, optional UniTask & Unit Tests |
-| **[SAGE Addressables UI](https://github.com/hoangndgcs18383/sage-addressables-ui-0.1.0)** | Reusable UPM UI & Asset Loading Package (`v0.2.0`) | Decoupled Addressables screen loader & UI navigation stack with sample scene and validation workflow |
-| **[Recycleable Scroll Rect](https://github.com/hoangndgcs18383/Recycleable-Scroll-Rect)** | High-Performance Unity UI Package | Dynamically recycles scroll list items to reduce instantiation spikes and GC allocations on large lists |
-| **[Shelvoria: Triple Goods Sort](https://github.com/hoangndgcs18383/shelvoria-releases)** | Indie Android Puzzle Release (`12/2026`) | Standalone Android APK release pipeline and triple-goods sorting gameplay |
+| **[ZeffStudioFrameWork](https://github.com/hoangndgcs18383/ZeffStudioFrameWork)** | Modular UPM Unity Framework (`v0.7.0`) | Explicit-ownership Addressables, Pooling, Encrypted Multi-slot Save, Async StateMachine, Layered UI, RedDot Tree, Localization, Procedural Tweening, UI Toolkit Editor tools, optional UniTask & Unit Tests |
+| **[SAGE Addressables UI](https://github.com/hoangndgcs18383/sage-addressables-ui-0.1.0)** | Reusable UPM UI & Asset Loader (`v0.2.0`) | Decoupled Addressables screen loader & UI navigation stack with sample scene and validation workflow |
+| **[Recycleable Scroll Rect](https://github.com/hoangndgcs18383/Recycleable-Scroll-Rect)** | High-Performance Unity UI Package | Dynamically recycles scroll list items to minimize instantiation spikes and GC allocations on large lists |
+
+---
+
+## Rapid Gameplay Prototypes (08–09/2026)
+
+| Prototype | Core Mechanics Implemented |
+|---|---|
+| **Smash Arena** | Physics-driven movement, collision/bounce mechanics, slow-motion, health/shield systems, wave spawning, pooled VFX |
+| **Gravity Slash** | Gravity-driven movement with adjustable acceleration/drag, orbital motion, high-speed slash attacks, gravity zones |
+| **Aegis Storm** | Multi-shield loadout system, bash-based projectile parries, enemy archetypes, wave stat scaling, pooled combat VFX |
+| **Spectrum Slayer** | Red/blue polarity combat states, color-reactive hazards & zones, bombs, black-hole forces, pooled world chunks |
+| **Drift Slash: Neon Takedown** | Mobile drift driving controls, acceleration & nitro boost, enemy pursuit/collision combat, survival scoring |
+| **Spirit Jack** | Twin-stick shooter prototype featuring time-freeze mechanics, physics-based combat, and responsive mobile touch controls |
 
 ---
 
@@ -122,17 +141,17 @@ Unity & C# Developer with **3.5+ years of production experience** shipping comme
 
 | Category | Skills & Tools |
 |---|---|
-| **Engine & Programming** | Unity (2D/3D), C#, Object-Oriented Programming (OOP), Design Patterns, Async / UniTask |
-| **Gameplay Systems** | Gameplay Architecture, Physics-Based Mechanics, Combat & Projectile Systems, Enemy AI & State Machines, Procedural Spawning, Event-Driven Architecture, UI Integration & Animation, Mobile Touch Controls |
-| **Optimization** | Object Pooling, Memory Management, Unity Profiler, Addressables, Asset Loading Optimization, 3D Rendering & Mobile Performance |
-| **Backend & SDKs** | RESTful APIs, WebSockets, Offline Caching, Firebase, Google AdMob, IronSource, IAP, Custom Third-Party SDK Wrappers |
-| **Development & Release** | Git, Debugging & Troubleshooting, Gameplay Prototyping, Unity Editor Tooling, UPM Packaging, Android (APK/AAB), iOS (Xcode, TestFlight, App Store) |
+| **Engine & Programming** | Unity 6 (`6000.x`) / Unity 2D & 3D, URP, C#, OOP, Design Patterns, Async / UniTask, JavaScript / TypeScript, Three.js |
+| **Gameplay Systems** | Modular Gameplay Architecture, Physics (`Rigidbody2D`/3D), Combat & Projectiles, NavMesh & Enemy AI / FSM, Procedural Spawning, Event-Driven Systems, uGUI & UI Toolkit, Cinemachine, Mobile Touch Controls |
+| **Optimization & QA** | Object Pooling, Memory & Allocation Profiling, Unity Profiler, Addressables, 3D Batching / Render Optimization, Android Swappy, EditMode & PlayMode Automated Testing |
+| **Backend & Services** | Cloudflare Workers & D1, Node.js, RESTful APIs, WebSockets, Offline Caching, Firebase (Auth / Analytics / Remote Config), AdMob & UMP, IronSource, IAP, Custom Native SDK Wrappers |
+| **Tooling & Release** | Git, Unity Editor Tooling, UPM Package Authoring, CoreWebView2, Fastlane, Android (APK/AAB), iOS (Xcode, TestFlight, App Store), WebGL, Windows x64 |
 
 ---
 
 ## Education & Certification
 
-- **FPT University — University of Greenwich** · B.Sc. in Website & Mobile Programming (`10/2018 – 08/2022`) · *Graduated with Good Standing*
+- **FPT Greenwich** · B.Sc. in Website & Mobile Programming (`10/2018 – 08/2022`) · *Graduated with Good Standing*
 - **The Game Developer Fresh Program** · Certificate of Achievement (`01/2023 – 03/2023`) · *Completed with Good Standing*
 
 ---
