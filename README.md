@@ -6,7 +6,7 @@
 
 Ho Chi Minh City, Vietnam · **3.5+ Years Production Experience** · Unity 6 / C# / URP / Mobile · WebGL · PC
 
-[![Download CV PDF](https://img.shields.io/badge/Resume-Download_2--Page_PDF-1D4ED8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/hoangndgcs18383/hoangndgcs18383/blob/main/NguyenDucHoang_UnityDeveloper_CV.pdf)
+[![Download CV PDF](https://img.shields.io/badge/Resume-Download_1--Page_ATS_PDF-1D4ED8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/hoangndgcs18383/hoangndgcs18383/blob/main/NguyenDucHoang_UnityDeveloper_CV.pdf)
 [![Play Live WebGL](https://img.shields.io/badge/Play_Now-Neon_Shift_WebGL-0F766E?style=for-the-badge&logo=webgl&logoColor=white)](https://nspr-api-prod.shelvoria-leaderboard.workers.dev/)
 [![itch.io Demos](https://img.shields.io/badge/Demos-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://hoang2607.itch.io)
 [![Email](https://img.shields.io/badge/Contact-Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hoangndgcs18383@gmail.com)
@@ -171,6 +171,6 @@ Ho Chi Minh City, Vietnam · **3.5+ Years Production Experience** · Unity 6 / C
 <div align="center">
 
 **Open to Unity Developer / Gameplay & Systems Programmer roles**  
-📧 [hoangndgcs18383@gmail.com](mailto:hoangndgcs18383@gmail.com) · 🎮 [hoang2607.itch.io](https://hoang2607.itch.io) · 📄 [Download 2-Page CV (PDF)](https://github.com/hoangndgcs18383/hoangndgcs18383/blob/main/NguyenDucHoang_UnityDeveloper_CV.pdf)
+📧 [hoangndgcs18383@gmail.com](mailto:hoangndgcs18383@gmail.com) · 🎮 [hoang2607.itch.io](https://hoang2607.itch.io) · 📄 [Download 1-Page ATS CV (PDF)](https://github.com/hoangndgcs18383/hoangndgcs18383/blob/main/NguyenDucHoang_UnityDeveloper_CV.pdf)
 
 </div>
